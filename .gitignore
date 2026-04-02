@@ -1,0 +1,37 @@
+# --- Java / Build Tools ---
+*.class
+*.log
+*.jar
+*.war
+*.ear
+target/
+.gradle/
+build/
+
+# --- IntelliJ IDEA ---
+.idea/
+*.iml
+out/
+gen/
+
+# --- Eclipse ---
+.metadata/
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+.settings/
+.classpath
+.project
+
+# --- Environment & Secrets ---
+.env
+.env.local
+config/secrets.*
+
+# --- OS Files ---
+.DS_Store
+Thumbs.db
